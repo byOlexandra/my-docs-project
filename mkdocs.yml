@@ -1,0 +1,11 @@
+site_name: Документація до Калькулятора
+site_author: Олександра Староватова
+site_description: "Проста та зрозуміла документація для консольного калькулятора."
+name: material
+language: uk
+nav:
+  - "Головна": "index.md"
+  - "Посібник користувача":
+      - "Встановлення": "guide/installation.md"
+      - "Приклади використання": "guide/usage.md"
+  - "Про проєкт": "about.md"
